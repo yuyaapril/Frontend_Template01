@@ -1,0 +1,49 @@
+*{
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Georgia";
+  font-weight: 400;
+  src: url("/fonts/Georgia.ttf");
+}
+
+body{
+  background-color: #434343;
+  color: #ffffff;
+  font-family: "Times New Roman" , serif;
+  font-size: 15px;
+  font-weight: 400;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+a{
+  display: inline-block;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+a:hover {
+  transition: 0.8s;
+  -webkit-transition: 0.8s;
+}
+img {
+  vertical-align: bottom;
+  max-width: 100%;
+}
+.wrapper {
+  margin: 0 auto;
+  max-width: 1920px;
+}
+.l-inner {
+  width: 95%;
+  margin: 0 auto;
+  max-width: 970px;
+}
+.clearfix::after{
+  display: block;
+  clear: both;
+  content: "";
+}
+
+
